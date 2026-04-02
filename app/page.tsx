@@ -13,7 +13,7 @@ export default function Home() {
           Maîtrisez l&apos;écosystème Claude
         </h1>
         <p className="mx-auto mb-8 max-w-2xl text-lg text-muted-foreground">
-          Formation interne Lockself — de Claude Chat aux Agent Teams,
+          Formation interne — de Claude Chat aux Agent Teams,
           découvrez comment l&apos;IA d&apos;Anthropic transforme le quotidien des devs
           et des équipes non-tech.
         </p>
@@ -55,7 +55,7 @@ export default function Home() {
             <Store className="h-8 w-8 text-primary" />
             <p className="text-2xl font-bold">Marketplace</p>
             <p className="text-sm text-muted-foreground">
-              Marketplace interne Lockself pour partager skills et plugins entre équipes
+              Marketplace interne pour partager skills et plugins entre équipes
             </p>
           </div>
         </div>

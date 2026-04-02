@@ -51,7 +51,7 @@ export default function SkillsPage() {
             </p>
           </div>
           <div className="rounded-lg border-2 border-primary p-4">
-            <h3 className="mb-2 text-sm font-semibold">Marketplace interne Lockself</h3>
+            <h3 className="mb-2 text-sm font-semibold">Marketplace interne</h3>
             <p className="text-sm text-muted-foreground">
               <strong>Portée entreprise</strong> — skills partagées entre toutes les équipes.
               Publiez vos skills pour que les collègues les installent en un clic.
@@ -65,7 +65,7 @@ export default function SkillsPage() {
 
       {/* Marketplace interne */}
       <section className="mb-12">
-        <h2 className="mb-4 text-xl font-semibold">Marketplace interne Lockself</h2>
+        <h2 className="mb-4 text-xl font-semibold">Marketplace interne</h2>
         <div className="rounded-lg border-2 border-primary bg-primary/5 p-6">
           <p className="mb-4 text-sm text-muted-foreground">
             La marketplace interne permet à chaque équipe de partager ses skills et plugins

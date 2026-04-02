@@ -2,7 +2,7 @@
 
 ## Contexte du projet
 Site de formation interne sur l'écosystème Claude (Anthropic).
-Présenté par Tiphen, Senior Front-End Dev chez Lockself.
+Présenté par Tiphen, Senior Front-End Dev.
 Audience double :
 - Devs React/TypeScript qui veulent comprendre Claude Code, les Skills, les Agent Teams
 - Profils non-tech (PM, ops, RH) qui veulent utiliser Claude Chat et Cowork au quotidien

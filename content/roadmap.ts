@@ -50,7 +50,7 @@ export const roadmapTracks: RoadmapTrackData[] = [
         resource: "Utiliser le scheduler intégré de Cowork",
       },
       {
-        title: "Marketplace interne Lockself",
+        title: "Marketplace interne",
         description: "Parcourir la marketplace interne de l'entreprise pour installer des skills et plugins partagés par les autres équipes. Comprendre comment réutiliser les automatisations existantes.",
         duration: "1h",
         difficulty: "Intermédiaire",
@@ -107,7 +107,7 @@ export const roadmapTracks: RoadmapTrackData[] = [
       },
       {
         title: "Publier sur la marketplace interne",
-        description: "Packager ses skills en plugins et les publier sur la marketplace interne Lockself pour que toute l'équipe en profite.",
+        description: "Packager ses skills en plugins et les publier sur la marketplace interne pour que toute l'équipe en profite.",
         duration: "2h",
         difficulty: "Avancé",
         resource: "Suivre le guide de publication interne",
@@ -149,7 +149,7 @@ export const roadmapTracks: RoadmapTrackData[] = [
       },
       {
         title: "Déployer sur la marketplace interne",
-        description: "Packager ses skills comme plugin, les publier sur la marketplace interne Lockself, gérer le versioning et la documentation pour que les autres équipes puissent les adopter facilement.",
+        description: "Packager ses skills comme plugin, les publier sur la marketplace interne, gérer le versioning et la documentation pour que les autres équipes puissent les adopter facilement.",
         duration: "3h",
         difficulty: "Avancé",
         resource: "Suivre le guide de publication et de gouvernance interne",

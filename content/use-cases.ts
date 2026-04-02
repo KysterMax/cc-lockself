@@ -64,7 +64,7 @@ export const useCases: UseCase[] = [
     title: "Marketplace interne de skills",
     role: "Tech Lead / Tous",
     icon: "Store",
-    description: "La marketplace interne Lockself permet à chaque équipe de publier ses skills et plugins. Les autres équipes les installent en un clic, évitant de réinventer les mêmes automatisations.",
+    description: "La marketplace interne permet à chaque équipe de publier ses skills et plugins. Les autres équipes les installent en un clic, évitant de réinventer les mêmes automatisations.",
     workflow: [
       "Un dev crée une skill utile (ex: /code-review, /deploy)",
       "Il la package en plugin et la publie sur la marketplace interne",

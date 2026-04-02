@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-  title: "Claude Ecosystem Trainer — Lockself",
+  title: "Claude Ecosystem Trainer",
   description:
     "Formation interne sur l'écosystème Claude : Chat, Code, Cowork, Skills, Agent Teams et MCP.",
 }
@@ -38,7 +38,7 @@ export default function RootLayout({
             <Nav />
             <main className="flex-1">{children}</main>
             <footer className="border-t py-6 text-center text-xs text-muted-foreground">
-              Présenté par Tiphen — Senior Front-End Dev @ Lockself
+              Présenté par Tiphen — Senior Front-End Dev
             </footer>
           </TooltipProvider>
         </ThemeProvider>

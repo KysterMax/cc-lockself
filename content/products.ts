@@ -26,7 +26,7 @@ export const products: Product[] = [
     audience: "Développeurs — du junior qui apprend au senior qui accélère",
     features: [
       "Édition de code multi-fichiers avec compréhension du repo",
-      "Skills personnalisables + marketplace interne Lockself",
+      "Skills personnalisables + marketplace interne d'entreprise",
       "Agent Teams pour orchestrer des tâches parallèles",
     ],
     docUrl: "https://code.claude.com/docs",
